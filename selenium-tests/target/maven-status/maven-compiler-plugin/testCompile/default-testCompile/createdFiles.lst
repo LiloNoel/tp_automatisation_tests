@@ -1,4 +1,4 @@
 config/DriverFactory.class
-config/Config.class
 pages/LoginPage.class
+config/Config.class
 tests/LoginTest.class
